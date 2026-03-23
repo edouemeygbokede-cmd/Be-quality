@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>À propos — Be Quality · Elsa Benserade</title>
+  <meta name="description" content="Elsa Benserade, consultante qualité indépendante, fondatrice du cabinet Be Quality. Expertise en hygiène alimentaire, audits et formations.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo"><span>Be</span> Quality</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="about.html" class="active">À propos</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="sectors.html">Secteurs</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta">Prendre contact</a>
+  <button class="nav-hamburger" onclick="toggleMenu()" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<nav class="nav-mobile" id="navMobile">
+  <a href="index.html">Accueil</a>
+  <a href="about.html">À propos</a>
+  <a href="services.html">Services</a>
+  <a href="sectors.html">Secteurs</a>
+  <a href="contact.html">Contact</a>
+  <a href="contact.html" class="nav-mobile-cta">Prendre contact</a>
+</nav>
+
+<script>
+function toggleMenu(){
+  var m=document.getElementById('navMobile');
+  m.classList.toggle('open');
+}
+document.addEventListener('click',function(e){
+  var m=document.getElementById('navMobile');
+  if(m.classList.contains('open')&&!m.contains(e.target)&&!e.target.closest('.nav-hamburger'))m.classList.remove('open');
+});
+</script>
+
+
+<div class="page-header">
+  <p class="page-header-eyebrow">Le cabinet</p>
+  <h1 class="page-header-title">Elsa Benserade — <em>À propos</em></h1>
+</div>
+
+<section class="section">
+  <div class="about-grid">
+
+    <!-- COLONNE GAUCHE : VISUEL -->
+    <div style="position:relative;">
+      <div style="background:var(--rose);border-radius:12px;height:420px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;">
+        <div style="position:absolute;bottom:-30px;right:-30px;width:180px;height:180px;border-radius:50%;background:var(--rose-med);opacity:0.5;"></div>
+        <img src="elsa.jpg" alt="Elsa Benserade" style="width:100%;height:100%;object-fit:cover;border-radius:12px;">
+      </div>
+      <div style="position:absolute;bottom:-24px;left:24px;right:24px;background:var(--white);border-radius:8px;padding:1.2rem 1.5rem;box-shadow:0 10px 40px rgba(42,31,26,0.08);">
+        <p style="font-family:var(--serif);font-size:1rem;font-style:italic;color:var(--ink-light);line-height:1.5;">"La qualité ne s'impose pas, elle se construit — avec les équipes, sur le terrain."</p>
+      </div>
+    </div>
+
+    <!-- COLONNE DROITE : TEXTE -->
+    <div style="padding-top:1rem;">
+      <p class="section-eyebrow">Consultante indépendante</p>
+      <h2 class="section-title">Une experte <em>de terrain</em></h2>
+      <div class="divider"></div>
+
+      <p style="font-size:0.88rem;font-weight:300;line-height:1.9;color:var(--ink-light);margin-bottom:1.5rem;">
+        Elsa Benserade accompagne les professionnels de l'agroalimentaire et de la distribution dans leur démarche qualité. Pédagogue et rigoureuse, elle intervient aussi bien en audit qu'en formation, avec une approche humaine et adaptée à chaque contexte.
+      </p>
+      <p style="font-size:0.88rem;font-weight:300;line-height:1.9;color:var(--ink-light);margin-bottom:2rem;">
+        Fondatrice du cabinet <strong style="font-weight:500;color:var(--ink);">Be Quality</strong>, elle a notamment travaillé avec 7 enseignes Intermarché, œuvrant à la révision de leur Plan de Maîtrise Sanitaire, la préparation à la certification IFS et l'obtention du Label RSE.
+      </p>
+
+      <!-- TIMELINE -->
+      <div style="border-left:2px solid var(--rose-med);padding-left:1.5rem;">
+        <div style="margin-bottom:1.5rem;position:relative;">
+          <div style="position:absolute;left:-1.85rem;top:4px;width:10px;height:10px;border-radius:50%;background:var(--rose-deep);"></div>
+          <p style="font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--rose-deep);margin-bottom:0.3rem;">Formation</p>
+          <p style="font-size:0.85rem;font-weight:300;line-height:1.6;color:var(--ink-light);">Cursus en qualité & hygiène alimentaire — formation initiale et continue</p>
+        </div>
+        <div style="margin-bottom:1.5rem;position:relative;">
+          <div style="position:absolute;left:-1.85rem;top:4px;width:10px;height:10px;border-radius:50%;background:var(--rose-deep);"></div>
+          <p style="font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--rose-deep);margin-bottom:0.3rem;">Terrain</p>
+          <p style="font-size:0.85rem;font-weight:300;line-height:1.6;color:var(--ink-light);">Missions en grande distribution — 7 enseignes Intermarché, audits, PMS, IFS</p>
+        </div>
+        <div style="position:relative;">
+          <div style="position:absolute;left:-1.85rem;top:4px;width:10px;height:10px;border-radius:50%;background:var(--rose-deep);"></div>
+          <p style="font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--rose-deep);margin-bottom:0.3rem;">Aujourd'hui</p>
+          <p style="font-size:0.85rem;font-weight:300;line-height:1.6;color:var(--ink-light);">Cabinet Be Quality — conseil indépendant en hygiène, qualité et prévention</p>
+        </div>
+      </div>
+
+      <a href="contact.html" class="btn-primary" style="margin-top:2.5rem;display:inline-block;">Travailler avec Elsa</a>
+    </div>
+  </div>
+</section>
+
+<!-- VALEURS -->
+<section class="section section-alt">
+  <p class="section-eyebrow">Philosophie</p>
+  <h2 class="section-title">Les valeurs <em>Be Quality</em></h2>
+  <div class="divider"></div>
+  <div class="valeurs-grid">
+    <div style="padding:2rem;border-top:2px solid var(--rose-deep);">
+      <p style="font-family:var(--serif);font-size:1.3rem;font-weight:400;color:var(--ink);margin-bottom:0.8rem;">Proximité</p>
+      <p style="font-size:0.82rem;font-weight:300;line-height:1.7;color:var(--ink-light);">Chaque client est unique. L'accompagnement Be Quality s'adapte à votre structure, vos équipes et vos contraintes du quotidien.</p>
+    </div>
+    <div style="padding:2rem;border-top:2px solid var(--rose-deep);">
+      <p style="font-family:var(--serif);font-size:1.3rem;font-weight:400;color:var(--ink);margin-bottom:0.8rem;">Rigueur</p>
+      <p style="font-size:0.82rem;font-weight:300;line-height:1.7;color:var(--ink-light);">Un suivi méthodique, des livrables clairs et des recommandations actionnables immédiatement sur le terrain.</p>
+    </div>
+    <div style="padding:2rem;border-top:2px solid var(--rose-deep);">
+      <p style="font-family:var(--serif);font-size:1.3rem;font-weight:400;color:var(--ink);margin-bottom:0.8rem;">Pédagogie</p>
+      <p style="font-size:0.82rem;font-weight:300;line-height:1.7;color:var(--ink-light);">Former, c'est transmettre. Elsa accompagne vos équipes pour qu'elles s'approprient durablement les bonnes pratiques.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>
+    <div class="footer-logo">Be Quality</div>
+    <div class="footer-tagline">Hygiène · Qualité · Prévention</div>
+  </div>
+  <div class="footer-copy">© 2025 Be Quality — Elsa Benserade · Cabinet indépendant</div>
+</footer>
+
+</body>
+</html>

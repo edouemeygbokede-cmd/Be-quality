@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services — Be Quality · Hygiène, Qualité & Prévention</title>
+  <meta name="description" content="Audits qualité, formations hygiène, Plan de Maîtrise Sanitaire, certifications IFS/BRC, RSE. Découvrez toutes les prestations du cabinet Be Quality.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo"><span>Be</span> Quality</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="about.html">À propos</a></li>
+    <li><a href="services.html" class="active">Services</a></li>
+    <li><a href="sectors.html">Secteurs</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta">Prendre contact</a>
+  <button class="nav-hamburger" onclick="toggleMenu()" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<nav class="nav-mobile" id="navMobile">
+  <a href="index.html">Accueil</a>
+  <a href="about.html">À propos</a>
+  <a href="services.html">Services</a>
+  <a href="sectors.html">Secteurs</a>
+  <a href="contact.html">Contact</a>
+  <a href="contact.html" class="nav-mobile-cta">Prendre contact</a>
+</nav>
+
+<script>
+function toggleMenu(){
+  var m=document.getElementById('navMobile');
+  m.classList.toggle('open');
+}
+document.addEventListener('click',function(e){
+  var m=document.getElementById('navMobile');
+  if(m.classList.contains('open')&&!m.contains(e.target)&&!e.target.closest('.nav-hamburger'))m.classList.remove('open');
+});
+</script>
+
+
+<div class="page-header">
+  <p class="page-header-eyebrow">Prestations</p>
+  <h1 class="page-header-title">Les <em>services</em> Be Quality</h1>
+</div>
+
+<section class="section section-alt">
+  <div style="max-width:700px;margin-bottom:3.5rem;">
+    <p class="section-eyebrow">Une offre complète</p>
+    <h2 class="section-title">Du diagnostic <em>à l'action</em></h2>
+    <div class="divider"></div>
+    <p class="section-sub">Chaque mission est sur-mesure. Be Quality s'adapte à votre structure, vos contraintes et vos objectifs pour vous accompagner de façon concrète et durable.</p>
+  </div>
+
+  <div class="services-grid">
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+      </div>
+      <p class="service-title">Audits qualité & hygiène</p>
+      <p class="service-desc">Visite terrain complète, grille d'évaluation exhaustive, rapport détaillé avec plan d'action priorisé. Préparation aux audits de certification (IFS, BRC, NF EN ISO 22000).</p>
+      <div class="service-tags"><span class="tag">IFS</span><span class="tag">BRC</span><span class="tag">HACCP</span><span class="tag">Terrain</span></div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+      </div>
+      <p class="service-title">Formations hygiène alimentaire</p>
+      <p class="service-desc">Sessions théoriques et pratiques pour tous les niveaux : opérateurs, chefs de rayon, responsables qualité. Format intra-entreprise, sur-mesure et adapté à vos métiers.</p>
+      <div class="service-tags"><span class="tag">Intra</span><span class="tag">Pédagogie</span><span class="tag">Bonnes pratiques</span></div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+      </div>
+      <p class="service-title">Plan de Maîtrise Sanitaire</p>
+      <p class="service-desc">Élaboration ou révision complète de votre PMS : analyse des dangers, procédures HACCP, guides de bonnes pratiques spécifiques (fumaison, conditionnement sous-vide…).</p>
+      <div class="service-tags"><span class="tag">PMS</span><span class="tag">HACCP</span><span class="tag">Guides spécifiques</span></div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+      </div>
+      <p class="service-title">Actions correctives & suivi</p>
+      <p class="service-desc">Analyse des non-conformités identifiées lors des audits, mise en place de solutions terrain immédiates et durables, suivi des indicateurs et vérification de l'efficacité.</p>
+      <div class="service-tags"><span class="tag">Non-conformités</span><span class="tag">Indicateurs</span><span class="tag">Suivi</span></div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064"/></svg>
+      </div>
+      <p class="service-title">RSE & Développement durable</p>
+      <p class="service-desc">Accompagnement à l'obtention du Label RSE, démarche environnementale et sociale intégrée à la politique qualité de l'établissement.</p>
+      <div class="service-tags"><span class="tag">Label RSE</span><span class="tag">Responsabilité sociale</span></div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+      </div>
+      <p class="service-title">Gestion de crise sanitaire</p>
+      <p class="service-desc">Protocoles de gestion d'incidents alimentaires (rappels produit, contaminations), communication interne, coordination avec les autorités compétentes (DDPP).</p>
+      <div class="service-tags"><span class="tag">Crise</span><span class="tag">Protocoles</span><span class="tag">DDPP</span></div>
+    </div>
+
+  </div>
+
+  <div style="text-align:center;margin-top:3rem;">
+    <a href="contact.html" class="btn-primary">Demander un devis personnalisé</a>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section">
+  <p class="section-eyebrow">Comment ça se passe</p>
+  <h2 class="section-title">Une méthode <em>claire</em>, étape par étape</h2>
+  <div class="divider"></div>
+  <div class="process-grid">
+    <div style="text-align:center;padding:1.5rem;">
+      <div style="width:48px;height:48px;border-radius:50%;background:var(--rose);display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;font-family:var(--serif);font-size:1.4rem;color:var(--rose-deep);">1</div>
+      <p style="font-family:var(--serif);font-size:1.1rem;font-weight:400;color:var(--ink);margin-bottom:0.5rem;">Échange initial</p>
+      <p style="font-size:0.8rem;font-weight:300;color:var(--ink-light);line-height:1.6;">Appel ou rendez-vous pour comprendre votre contexte et vos besoins.</p>
+    </div>
+    <div style="text-align:center;padding:1.5rem;">
+      <div style="width:48px;height:48px;border-radius:50%;background:var(--rose);display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;font-family:var(--serif);font-size:1.4rem;color:var(--rose-deep);">2</div>
+      <p style="font-family:var(--serif);font-size:1.1rem;font-weight:400;color:var(--ink);margin-bottom:0.5rem;">Diagnostic</p>
+      <p style="font-size:0.8rem;font-weight:300;color:var(--ink-light);line-height:1.6;">Visite terrain ou analyse documentaire pour évaluer l'état des lieux.</p>
+    </div>
+    <div style="text-align:center;padding:1.5rem;">
+      <div style="width:48px;height:48px;border-radius:50%;background:var(--rose);display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;font-family:var(--serif);font-size:1.4rem;color:var(--rose-deep);">3</div>
+      <p style="font-family:var(--serif);font-size:1.1rem;font-weight:400;color:var(--ink);margin-bottom:0.5rem;">Plan d'action</p>
+      <p style="font-size:0.8rem;font-weight:300;color:var(--ink-light);line-height:1.6;">Remise d'un rapport détaillé avec recommandations priorisées.</p>
+    </div>
+    <div style="text-align:center;padding:1.5rem;">
+      <div style="width:48px;height:48px;border-radius:50%;background:var(--rose-deep);display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;font-family:var(--serif);font-size:1.4rem;color:var(--white);">4</div>
+      <p style="font-family:var(--serif);font-size:1.1rem;font-weight:400;color:var(--ink);margin-bottom:0.5rem;">Accompagnement</p>
+      <p style="font-size:0.8rem;font-weight:300;color:var(--ink-light);line-height:1.6;">Suivi de la mise en œuvre et ajustements selon les résultats obtenus.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>
+    <div class="footer-logo">Be Quality</div>
+    <div class="footer-tagline">Hygiène · Qualité · Prévention</div>
+  </div>
+  <div class="footer-copy">© 2025 Be Quality — Elsa Benserade · Cabinet indépendant</div>
+</footer>
+
+</body>
+</html>

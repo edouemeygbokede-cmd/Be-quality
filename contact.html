@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Be Quality · Elsa Benserade</title>
+  <meta name="description" content="Contactez le cabinet Be Quality pour un audit, une formation ou un accompagnement en qualité alimentaire. Elsa Benserade, consultante indépendante.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo"><span>Be</span> Quality</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="about.html">À propos</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="sectors.html">Secteurs</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta">Prendre contact</a>
+  <button class="nav-hamburger" onclick="toggleMenu()" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<nav class="nav-mobile" id="navMobile">
+  <a href="index.html">Accueil</a>
+  <a href="about.html">À propos</a>
+  <a href="services.html">Services</a>
+  <a href="sectors.html">Secteurs</a>
+  <a href="contact.html">Contact</a>
+  <a href="contact.html" class="nav-mobile-cta">Prendre contact</a>
+</nav>
+
+<script>
+function toggleMenu(){
+  var m=document.getElementById('navMobile');
+  m.classList.toggle('open');
+}
+document.addEventListener('click',function(e){
+  var m=document.getElementById('navMobile');
+  if(m.classList.contains('open')&&!m.contains(e.target)&&!e.target.closest('.nav-hamburger'))m.classList.remove('open');
+});
+</script>
+
+
+<div class="page-header">
+  <p class="page-header-eyebrow">Parlons-nous</p>
+  <h1 class="page-header-title"><em>Prendre contact</em></h1>
+</div>
+
+<section class="section">
+  <div class="contact-grid">
+
+    <!-- FORMULAIRE -->
+    <div>
+      <p class="section-eyebrow">Formulaire de contact</p>
+      <h2 style="font-family:var(--serif);font-size:1.8rem;font-weight:300;color:var(--ink);margin-bottom:0.5rem;">Votre projet mérite<br><em style="color:var(--rose-deep);">une réponse rapide</em></h2>
+      <p style="font-size:0.82rem;font-weight:300;color:var(--ink-light);margin-bottom:2rem;line-height:1.7;">Décrivez votre besoin, Elsa vous recontacte sous 48h pour convenir d'un premier échange.</p>
+
+      <form action="#" method="post">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="prenom">Prénom</label>
+            <input class="form-input" type="text" id="prenom" name="prenom" placeholder="Marie" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="nom">Nom</label>
+            <input class="form-input" type="text" id="nom" name="nom" placeholder="Dupont" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="email">Email professionnel</label>
+          <input class="form-input" type="email" id="email" name="email" placeholder="m.dupont@societe.fr" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="tel">Téléphone (optionnel)</label>
+          <input class="form-input" type="tel" id="tel" name="tel" placeholder="06 00 00 00 00">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="societe">Société / Enseigne</label>
+          <input class="form-input" type="text" id="societe" name="societe" placeholder="Intermarché, Nom de votre SARL...">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="sujet">Type de demande</label>
+          <select class="form-input" id="sujet" name="sujet">
+            <option value="" disabled selected>Sélectionnez...</option>
+            <option value="audit">Audit qualité / hygiène</option>
+            <option value="formation">Formation hygiène</option>
+            <option value="pms">Plan de Maîtrise Sanitaire</option>
+            <option value="certification">Préparation certification IFS / BRC</option>
+            <option value="rse">Démarche RSE</option>
+            <option value="autre">Autre demande</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="message">Votre message</label>
+          <textarea class="form-input" id="message" name="message" placeholder="Décrivez votre contexte, vos besoins, vos contraintes..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%;text-align:center;">Envoyer le message</button>
+      </form>
+    </div>
+
+    <!-- INFOS CONTACT -->
+    <div style="padding-top:3.5rem;">
+
+      <div style="display:flex;align-items:flex-start;gap:1rem;margin-bottom:1.8rem;">
+        <div style="width:36px;height:36px;background:var(--rose);border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9e5f4a" stroke-width="1.5"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        </div>
+        <div>
+          <p style="font-size:0.7rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--rose-deep);margin-bottom:0.2rem;">Localisation</p>
+          <p style="font-size:0.9rem;font-weight:300;color:var(--ink);">Région Auvergne-Rhône-Alpes</p>
+          <p style="font-size:0.8rem;font-weight:300;color:var(--ink-light);">Déplacements France entière</p>
+        </div>
+      </div>
+
+      <div style="display:flex;align-items:flex-start;gap:1rem;margin-bottom:1.8rem;">
+        <div style="width:36px;height:36px;background:var(--rose);border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9e5f4a" stroke-width="1.5"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+        </div>
+        <div>
+          <p style="font-size:0.7rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--rose-deep);margin-bottom:0.2rem;">Email</p>
+          <p style="font-size:0.9rem;font-weight:300;color:var(--ink);"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="25464a4b5144465165474008545044494c515c0b4357">[email&#160;protected]</a></p>
+        </div>
+      </div>
+
+      <div style="display:flex;align-items:flex-start;gap:1rem;margin-bottom:2.5rem;">
+        <div style="width:36px;height:36px;background:var(--rose);border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9e5f4a" stroke-width="1.5"><path d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+        </div>
+        <div>
+          <p style="font-size:0.7rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--rose-deep);margin-bottom:0.2rem;">Statut</p>
+          <p style="font-size:0.9rem;font-weight:300;color:var(--ink);">Consultante indépendante</p>
+          <p style="font-size:0.8rem;font-weight:300;color:var(--ink-light);">Missions ponctuelles & contrats réguliers</p>
+        </div>
+      </div>
+
+      <!-- CITATION -->
+      <div style="background:var(--rose);border-radius:8px;padding:2rem;">
+        <p style="font-family:var(--serif);font-size:1.05rem;font-style:italic;color:var(--ink);line-height:1.6;margin-bottom:1rem;">"Chaque établissement est unique. Je m'adapte à vos contraintes pour vous proposer un accompagnement sur-mesure, humain et efficace."</p>
+        <p style="font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--rose-deep);">— Elsa Benserade, fondatrice Be Quality</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>
+    <div class="footer-logo">Be Quality</div>
+    <div class="footer-tagline">Hygiène · Qualité · Prévention</div>
+  </div
